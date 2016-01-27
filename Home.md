@@ -52,7 +52,7 @@ let
   (print (+ a b)))
 ```
 
-```
+```lisp
 (setq a "hoge")
 (let ((a 10)) (print a))
 (let ((a nil)) (print a))
@@ -60,7 +60,7 @@ let
 ```
 
 cons
-```
+```lisp
 (print (cons 1 2))
 (print (cons (cons 1 2) (cons 3 4)))
 (print (cons 1 nil))
@@ -70,12 +70,12 @@ cons
 ```
 
 for
-```
+```lisp
 (for i 1 5 (print i))
 (for j 1 5 (print j))
 ```
 
-```
+```lisp
 (let ((a 10))
   (for i 0 a
     (print i)))
